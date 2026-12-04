@@ -1,28 +1,102 @@
 {
-  "appName": "MOMK DIGITAL",
-  "version": "1.0.0",
-  "forceUpdate": false,
-  "announcement": "Welcome to MOMK DIGITAL",
+  "app": {
+    "name": "YOUR_APP_NAME",
+    "packageName": "YOUR_PACKAGE_NAME",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "description": "YOUR_APP_DESCRIPTION",
+    "developer": "MOMK DIGITAL",
+    "websiteUrl": "",
+    "privacyPolicyUrl": "",
+    "termsUrl": ""
+  },
+  "status": {
+    "enabled": true,
+    "maintenanceMode": false,
+    "maintenanceMessage": "",
+    "forceUpdate": false,
+    "minimumSupportedVersion": "1.0.0",
+    "latestVersion": "1.0.0",
+    "updateTitle": "Update Available",
+    "updateMessage": "",
+    "updateUrl": ""
+  },
+  "content": {
+    "announcementEnabled": true,
+    "announcementTitle": "Welcome",
+    "announcementMessage": "Welcome to our app!",
+    "noticeEnabled": false,
+    "noticeMessage": ""
+  },
+  "media": {
+    "logoUrl": "",
+    "splashImageUrl": "",
+    "bannerUrls": [],
+    "backgroundImageUrl": [],
+    "iconUrl": ""
+  },
+  "links": {
+    "telegramUrl": "",
+    "telegramChannelUrl": "",
+    "telegramGroupUrl": "",
+    "instagramUrl": "",
+    "youtubeUrl": "",
+    "facebookUrl": "",
+    "websiteUrl": "",
+    "supportUrl": "",
+    "email": ""
+  },
   "buttons": [
     {
-      "id": "telegram",
-      "text": "JOIN TELEGRAM",
-      "url": "https://t.me/momkdigital",
+      "id": "primary",
+      "title": "OPEN",
+      "url": "",
       "enabled": true
     },
     {
       "id": "download",
-      "text": "DOWNLOAD",
+      "title": "DOWNLOAD",
+      "url": "",
+      "enabled": false
+    },
+    {
+      "id": "telegram",
+      "title": "JOIN TELEGRAM",
+      "url": "",
+      "enabled": false
+    },
+    {
+      "id": "support",
+      "title": "CONTACT SUPPORT",
       "url": "",
       "enabled": false
     }
   ],
-  "images": {
-    "logo": "",
-    "banner": ""
+  "features": {
+    "showAnnouncements": true,
+    "showBanners": true,
+    "showUpdateButton": true,
+    "showTelegramButton": true,
+    "showSupportButton": true
   },
-  "links": {
-    "telegram": "https://t.me/momkdigital"
+  "ads": {
+    "enabled": false,
+    "provider": "",
+    "appId": "",
+    "bannerAdUnitId": "",
+    "interstitialAdUnitId": "",
+    "rewardedAdUnitId": "",
+    "nativeAdUnitId": ""
   },
-  "updatedAt": "2026-12-04"
+  "appearance": {
+    "theme": "system",
+    "primaryColor": "#F5C400",
+    "accentColor": "#FFFFFF",
+    "darkModeEnabled": true
+  },
+  "metadata": {
+    "configVersion": 1,
+    "updatedAt": "2026-12-04",
+    "notes": "Replace placeholder values and URLs before using in production."
+  }
 }
