@@ -1,0 +1,28 @@
+{
+  "appName": "MOMK DIGITAL",
+  "version": "1.0.0",
+  "forceUpdate": false,
+  "announcement": "Welcome to MOMK DIGITAL",
+  "buttons": [
+    {
+      "id": "telegram",
+      "text": "JOIN TELEGRAM",
+      "url": "https://t.me/momkdigital",
+      "enabled": true
+    },
+    {
+      "id": "download",
+      "text": "DOWNLOAD",
+      "url": "",
+      "enabled": false
+    }
+  ],
+  "images": {
+    "logo": "",
+    "banner": ""
+  },
+  "links": {
+    "telegram": "https://t.me/momkdigital"
+  },
+  "updatedAt": "2026-12-04"
+}
